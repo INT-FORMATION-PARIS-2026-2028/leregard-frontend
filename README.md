@@ -1,6 +1,6 @@
-# LePointDeVue - Frontend
+# LeRegard - Frontend
 
-Interface utilisateur web et espace d'administration du journal en ligne **LePointDeVue**.
+Interface utilisateur web et espace d'administration du journal en ligne **LeRegard**.
 
 ## Stack Technique
 - **Framework** : React
@@ -14,3 +14,4 @@ Interface utilisateur web et espace d'administration du journal en ligne **LePoi
 - `production` : Environnement de production
 - `develop` : Intégration et développement en cours
 - `feature` : Fonctionnalités
+
